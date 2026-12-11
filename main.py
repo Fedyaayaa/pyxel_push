@@ -1,5 +1,11 @@
 import pyxel
 
+def update():
+    pass  # steps 1 and 2
+
+def draw():  # step 3
+    pyxel.cls(pyxel.COLOR_NAVY)
+    pyxel.text(62, 56, "Bonjour !", pyxel.COLOR_WHITE)
 
 state = {
     "grille": [],
