@@ -1,7 +1,7 @@
 import pyxel
 
 
-state{
+state = {
     "grille": [],
     "ligne": 0,
     "colonne": 0,
